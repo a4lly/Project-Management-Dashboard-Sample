@@ -1,34 +1,22 @@
-# Project Management Dashboard Sample
+# Project Management Dashboard
 
-A sample project management dashboard built with HTML, CSS, and JavaScript. This repository demonstrates a functional dashboard interface for managing projects, tasks, and team collaboration.
+A lightweight front-end prototype of an Agile sprint board, built with HTML, CSS and JavaScript.
 
 ## Features
 
-- **Project Overview** - View and manage all your projects at a glance
-- **Task Management** - Create, track, and organize tasks within projects
-- **Team Collaboration** - Monitor team member activities and assignments
-- **Dashboard Analytics** - Visual representations of project metrics and progress
-- **Responsive Design** - Works seamlessly on desktop and mobile devices
-- **Interactive UI** - Dynamic interface with smooth interactions
+- Three workflow columns: To Do, In Progress and Done
+- Sample task cards with assignees and task identifiers
+- Drag-and-drop movement between columns
 
-## Technologies Used
+## Run locally
 
-- **HTML5** - Semantic markup and structure
-- **CSS3** - Modern styling and responsive layout
-- **JavaScript** - Dynamic functionality and interactivity
+Open [PMDS/project 1.html](PMDS/project%201.html) in a modern browser. No installation or external dependencies are required.
 
-## Getting Started
+## Project structure
 
-*Project updated on 25/08/2026
+- `PMDS/` — canonical HTML, CSS and JavaScript source
+- Earlier identical source files remain available through Git history.
 
-### Prerequisites
+## Limitations
 
-- A modern web browser (Chrome, Firefox, Safari, or Edge)
-- No external dependencies or build tools required
-
-### Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/a4lly/Project-Management-Dashboard-Sample.git
-cd Project-Management-Dashboard-Sample
+This is a UI prototype, not a full project management system. It does not implement a backend, persistent task storage, authentication, reporting or multi-user collaboration.
